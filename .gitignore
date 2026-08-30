@@ -15,9 +15,6 @@ __pycache__/
 node_modules/
 venv/
 .venv/
-.env
-.env.local
-.env.*
 !.env.example
 
 # Karate test artifacts
@@ -34,7 +31,6 @@ tests/postgresql-jdbc.jar
 *.swo
 
 # Editors
-.vscode/
 .idea/
 
 # Coverage
@@ -84,3 +80,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+config.bat
